@@ -181,7 +181,7 @@ export default function NameDetailPage({ params }: { params: Params }) {
       <div className="mt-10 flex flex-wrap gap-3">
         <Link
           href="/"
-          className="rounded-full border border-line bg-surface px-5 py-2.5 text-sm font-medium text-ink transition-colors hover:border-clay/40"
+          className="rounded-full border border-line bg-surface px-5 py-2.5 text-sm font-medium text-ink transition-colors hover:border-pink/40"
         >
           Tüm isimlere dön
         </Link>

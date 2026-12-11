@@ -198,7 +198,7 @@ export function Explorer({
           <button
             type="button"
             onClick={() => setLimit((value) => value + PAGE)}
-            className="rounded-full border border-line bg-surface px-5 py-2.5 text-sm font-medium text-ink shadow-soft transition-colors hover:border-clay/40"
+            className="rounded-full border border-line bg-surface px-5 py-2.5 text-sm font-medium text-ink shadow-soft transition-colors hover:border-pink/40"
           >
             Daha fazla göster ({filtered.length - visible.length} isim)
           </button>

@@ -77,8 +77,8 @@ export function FavoriteButton({
         aria-pressed={active}
         className={`inline-flex items-center gap-2 rounded-full border px-4 py-2 text-sm font-medium transition-colors ${
           active
-            ? "border-clay/50 bg-clay/10 text-clay"
-            : "border-line bg-surface text-ink hover:border-clay/40"
+            ? "border-pink/50 bg-pink/10 text-pink"
+            : "border-line bg-surface text-ink hover:border-pink/40"
         }`}
       >
         <HeartIcon filled={active} />
@@ -96,8 +96,8 @@ export function FavoriteButton({
       title={label}
       className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full border transition-colors ${
         active
-          ? "border-clay/50 bg-clay/10 text-clay"
-          : "border-line bg-surface text-muted hover:text-clay"
+          ? "border-pink/50 bg-pink/10 text-pink"
+          : "border-line bg-surface text-muted hover:text-pink"
       }`}
     >
       <HeartIcon filled={active && ready} />

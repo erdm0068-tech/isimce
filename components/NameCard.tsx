@@ -6,7 +6,7 @@ import { FavoriteButton } from "@/components/FavoriteButton";
 const genderStyles: Record<string, string> = {
   kiz: "bg-rose-500/10 text-rose-700 dark:text-rose-300",
   erkek: "bg-sky-500/10 text-sky-700 dark:text-sky-300",
-  uniseks: "bg-teal/10 text-teal",
+  uniseks: "bg-blue/10 text-blue",
 };
 
 export function NameCard({ entry }: { entry: NameEntry }) {
@@ -16,7 +16,7 @@ export function NameCard({ entry }: { entry: NameEntry }) {
         <div>
           <Link
             href={`/isim/${entry.slug}/`}
-            className="font-serif text-xl leading-tight text-ink decoration-clay/40 underline-offset-4 group-hover:underline"
+            className="font-serif text-xl leading-tight text-ink decoration-pink/40 underline-offset-4 group-hover:underline"
           >
             {entry.name}
           </Link>
@@ -38,9 +38,9 @@ export function NameCard({ entry }: { entry: NameEntry }) {
         <span
           className={`inline-block h-1.5 w-1.5 rounded-full ${
             entry.quran === "geciyor"
-              ? "bg-teal"
+              ? "bg-blue"
               : entry.quran === "kok"
-                ? "bg-clay"
+                ? "bg-pink"
                 : entry.quran === "gecmiyor"
                   ? "bg-muted/40"
                   : "bg-muted/25"

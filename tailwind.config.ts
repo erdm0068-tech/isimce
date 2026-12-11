@@ -11,8 +11,8 @@ const config: Config = {
         ink: "rgb(var(--ink) / <alpha-value>)",
         muted: "rgb(var(--muted) / <alpha-value>)",
         line: "rgb(var(--line) / <alpha-value>)",
-        clay: "rgb(var(--clay) / <alpha-value>)",
-        teal: "rgb(var(--teal) / <alpha-value>)",
+        pink: "rgb(var(--pink) / <alpha-value>)",
+        blue: "rgb(var(--blue) / <alpha-value>)",
       },
       fontFamily: {
         serif: ["Iowan Old Style", "Palatino Linotype", "Palatino", "Georgia", "Times New Roman", "serif"],

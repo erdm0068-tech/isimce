@@ -26,7 +26,7 @@ export function FavoritesList({ entries }: { entries: NameEntry[] }) {
         </p>
         <Link
           href="/"
-          className="mt-5 inline-block rounded-full border border-line bg-surface px-5 py-2.5 text-sm font-medium text-ink transition-colors hover:border-clay/40"
+          className="mt-5 inline-block rounded-full border border-line bg-surface px-5 py-2.5 text-sm font-medium text-ink transition-colors hover:border-pink/40"
         >
           İsimlere göz at
         </Link>

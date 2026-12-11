@@ -29,7 +29,7 @@ export default function HomePage() {
 
       <section className="mx-auto max-w-6xl px-4 pb-8 pt-10 sm:px-6 sm:pt-16">
         <div className="max-w-3xl">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-clay">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-pink">
             Bebek ve çocuk isimleri sözlüğü
           </p>
           <h1 className="mt-3 text-3xl leading-tight text-ink sm:text-5xl">
@@ -64,6 +64,39 @@ export default function HomePage() {
           >
             Kaynaklar
           </Link>
+        </div>
+
+        <div className="mt-8 grid grid-cols-3 gap-3 sm:gap-4">
+          <div className="overflow-hidden rounded-2xl border border-line bg-surface shadow-soft">
+            <img
+              src="/images/kiz-cocuk.jpg"
+              alt="Gülümseyen kız çocuğu"
+              width={400}
+              height={400}
+              className="h-full w-full object-cover"
+              loading="lazy"
+            />
+          </div>
+          <div className="overflow-hidden rounded-2xl border border-line bg-surface shadow-soft">
+            <img
+              src="/images/cocuklar.jpg"
+              alt="Birlikte oynayan çocuklar"
+              width={400}
+              height={400}
+              className="h-full w-full object-cover"
+              loading="lazy"
+            />
+          </div>
+          <div className="overflow-hidden rounded-2xl border border-line bg-surface shadow-soft">
+            <img
+              src="/images/erkek-cocuk.jpg"
+              alt="Gülümseyen erkek çocuğu"
+              width={400}
+              height={400}
+              className="h-full w-full object-cover"
+              loading="lazy"
+            />
+          </div>
         </div>
       </section>
 
