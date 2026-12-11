@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --paper: 251 247 241;
+  --surface: 255 253 250;
+  --ink: 43 39 36;
+  --muted: 118 106 96;
+  --line: 231 222 210;
+  --clay: 156 88 58;
+  --teal: 45 107 98;
+}
+
+.dark {
+  --paper: 23 21 18;
+  --surface: 31 28 24;
+  --ink: 237 231 222;
+  --muted: 166 154 141;
+  --line: 58 52 45;
+  --clay: 217 154 108;
+  --teal: 123 191 174;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-paper text-ink font-sans antialiased;
+    background-image: radial-gradient(120% 80% at 50% -20%, rgb(var(--clay) / 0.07), transparent 60%);
+    background-repeat: no-repeat;
+  }
+
+  h1, h2, h3 {
+    @apply font-serif;
+    letter-spacing: -0.01em;
+  }
+
+  ::selection {
+    background: rgb(var(--clay) / 0.22);
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+    outline: 2px solid rgb(var(--teal) / 0.6);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-line bg-surface shadow-soft;
+  }
+
+  .field {
+    @apply w-full rounded-xl border border-line bg-surface px-3 py-2 text-sm text-ink placeholder:text-muted/70;
+  }
+
+  .chip {
+    @apply rounded-full border border-line bg-surface px-3 py-1.5 text-xs font-medium text-muted transition-colors hover:border-clay/40 hover:text-ink;
+  }
+
+  .chip-on {
+    @apply border-clay/50 bg-clay/10 text-clay;
+  }
+
+  .prose-tr p {
+    @apply text-[15px] leading-7 text-ink/85;
+  }
+}

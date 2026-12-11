@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /favoriler/
+
+Sitemap: https://isimce.net/sitemap.xml
