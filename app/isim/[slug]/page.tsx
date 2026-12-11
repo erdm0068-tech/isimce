@@ -36,12 +36,14 @@ export function generateMetadata({ params }: { params: Params }): Metadata {
   return {
     title: `${entry.name} isminin anlamı`,
     description,
-    alternates: { canonical: `/isim/${entry.slug}` },
+    alternates: { canonical: `/isim/${entry.slug}/` },
+    robots: { index: true, follow: true },
     openGraph: {
       title: `${entry.name} isminin anlamı ve kökeni`,
       description,
-      url: `/isim/${entry.slug}`,
+      url: `/isim/${entry.slug}/`,
       type: "article",
+      locale: "tr_TR",
     },
   };
 }
