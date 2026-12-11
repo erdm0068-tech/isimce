@@ -32,9 +32,7 @@ export const metadata: Metadata = {
     title: site.title,
     description: site.description,
   },
-  verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
-    ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
-    : undefined,
+  verification: { google: "google73f46147e76736d5" },
 };
 
 const themeScript = `(function(){try{var s=localStorage.getItem('isimce-tema');var d=s?s==='koyu':window.matchMedia('(prefers-color-scheme: dark)').matches;if(d){document.documentElement.classList.add('dark');}}catch(e){}})();`;
