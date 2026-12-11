@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /favoriler/
 
-Sitemap: https://isimce.net/sitemap.xml
+Sitemap: https://isimce.pages.dev/sitemap.xml
